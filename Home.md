@@ -1,1 +1,1 @@
-Welcome to the BeagleBone wiki!
+# Welcome to the BeagleBone wiki!
